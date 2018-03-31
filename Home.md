@@ -1,5 +1,6 @@
 Welcome to the PythonCourse wiki!
-Welcome to the PythonCourse wiki!
+This page is HIGHLY under construction :-)
+
 Main topics in this tutorial are:
 1. IoT
 1. Big Data Analysis with Pandas
